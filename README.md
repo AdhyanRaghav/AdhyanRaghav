@@ -39,11 +39,19 @@ I'm a Computer Science student focused on cybersecurity, security operations, Li
 
 ### Linux SOC Lab — Splunk (https://github.com/AdhyanRaghav/splunk-linux-soc-lab)
 
-A hands-on SOC home lab focused on Linux security monitoring and log investigation.
+A hands-on SOC home lab built using Splunk Enterprise to monitor Linux authentication activity, investigate security events, and develop SSH brute-force detection capabilities.
 
-- Collects and analyzes Linux authentication logs.
-- Uses SPL searches to investigate events and identify suspicious activity.
-- Explores security monitoring, dashboards, and alerting workflows.
+- Collects and analyzes Linux authentication logs using Splunk.
+- Monitors authentication failures and identifies targeted user accounts.
+- Extracts SSH source IPs and usernames using SPL and regular expressions.
+- Reconstructs actual failed authentication attempts from repeated-message log entries.
+- Implements rolling one-minute SSH failure detection using streamstats.
+- Classifies detected activity into Low, Medium, and High severity levels.
+- Analyzes source IP activity and distinct usernames targeted.
+- Includes dedicated Linux authentication monitoring and SSH threat detection dashboards.
+- Supports event-level investigation using extracted fields and original raw log data.
+
+Technologies: Splunk Enterprise, SPL, Linux, Kali Linux, SSH, SIEM, Log Analysis.
 
 ### File Integrity Checker (https://github.com/AdhyanRaghav/File_Integrity_Checker)
 
